@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#06080c">
+  <meta name="description" content="11.045.085 yargı kararı ve resmî mevzuat, doğrudan Claude ve ChatGPT içinde. Avukatlar ve hukuk büroları için, ayda $29'dan başlayan planlar. 14 gün ücretsiz.">
+  <title>Lexai Cloud MCP | Türk hukuku içtihat ve mevzuat MCP sunucusu</title>
+  <link rel="canonical" href="https://yukare.net/lexai/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231443f5' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M6 9h4v13h8v4H6z'/%3E%3Cpath fill='%23ffb300' d='M20 6h6v6h-6z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="top dark">
+    <div class="wrap">
+      <a class="brand" href="/lexai/"><span class="mark" aria-hidden="true">Lx</span><span>Lexai Cloud MCP</span></a>
+      <nav class="links" aria-label="Ana menü">
+        <a href="#isler">Kullanım</a>
+        <a href="#fiyatlar">Fiyatlar</a>
+        <a href="#veri">Veri sınırı</a>
+        <a href="#araclar">Araçlar</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="https://mcp.yukare.net/portal">Müşteri portalı</a>
+        <a class="portal on-color" href="#fiyatlar">Satın al</a>
+      </nav>
+      <details class="menu">
+        <summary class="on-color">Menü</summary>
+        <nav aria-label="Mobil menü">
+        <a href="#isler">Kullanım</a>
+        <a href="#fiyatlar">Fiyatlar</a>
+        <a href="#veri">Veri sınırı</a>
+        <a href="#araclar">Araçlar</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="https://mcp.yukare.net/portal">Müşteri portalı</a>
+        <a href="#fiyatlar">Satın al</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero dark">
+      <div class="wrap"><div class="wall-box">
+        <div class="wall">
+          <div class="intro">
+            <h1>Dakikalar süren emsal aramasını saniyelere indirin.</h1>
+            <div>
+              <p class="lead">11 milyon yargı kararı ve resmî mevzuat, doğrudan Claude ve ChatGPT'nin içinde. Sorunuzu yazın; emsal karar tam metniyle, kanun maddesi resmî metniyle gelsin.</p>
+              <div class="actions">
+                <a class="btn solid" href="#fiyatlar">Paketleri gör, satın al</a>
+                <a class="btn" href="https://mcp.yukare.net/portal?mode=register">14 gün ücretsiz dene</a>
+              </div>
+              <p class="fine">Ayda $29'dan başlar. Denemede kredi kartı istenmez, satın almada 14 gün koşulsuz iade vardır.</p>
+            </div>
+          </div>
+          <div class="console on-color" id="ornek" role="region" aria-label="Örnek arama">
+            <div class="asks" role="group" aria-label="Örnek sorgu seçin">
+              <button type="button" data-ask="0" aria-pressed="true">Kıdem tazminatı / Devamsızlık</button>
+              <button type="button" data-ask="1" aria-pressed="false">Anonim şirket genel kurul iptali</button>
+              <button type="button" data-ask="2" aria-pressed="false">TBK kira tespiti</button>
+            </div>
+            <div class="run" id="run">
+              <div class="call"><span id="ask-text">devamsızlık nedeniyle haklı fesih, kıdem tazminatı, ispat yükü</span><span class="clock"><b id="clock">1,18</b> sn</span></div>
+              <div class="bar" aria-hidden="true"><i></i></div>
+              <ol class="hits" id="hits" aria-label="İçtihat">
+                  <li><span class="court">Yargıtay 9. HD</span><span class="topic">Devamsızlığın haklı bir nedene dayanması</span><span class="score"><i style="--s:0.91"></i><b>0,91</b><small>BM25 #1</small></span></li>
+                  <li><span class="court">Yargıtay 9. HD</span><span class="topic">Devamsızlık tutanağı ve tanık anlatımı</span><span class="score"><i style="--s:0.87"></i><b>0,87</b><small>BM25 #3</small></span></li>
+                  <li><span class="court">BAM iş dairesi</span><span class="topic">Fesihte altı iş günlük süre</span><span class="score"><i style="--s:0.82"></i><b>0,82</b><small>BM25 #2</small></span></li>
+              </ol>
+              <ul class="laws" id="laws" aria-label="Mevzuat">
+                  <li><b>4857 s. İş K. m. 25/II-g</b><span>Devamsızlık nedeniyle haklı fesih</span></li>
+                  <li><b>4857 s. İş K. m. 26</b><span>Fesih hakkını kullanma süresi</span></li>
+                  <li><b>1475 s. K. m. 14</b><span>Kıdem tazminatı</span></li>
+              </ul>
+            </div>
+            <p class="tele"><b>0 dosya yüklendi</b><span>Kosinüs benzerliği ve BM25 sırası</span></p>
+            <p class="demo-note">Temsili gösterimdir. Konu, puan ve süre örnektir; gerçek aramada kararlar künyesiyle gelir.</p>
+            <p class="sr" id="demo-say" role="status"></p>
+          </div>
+          <button type="button" class="tile on-color archive w2 h2 t-cobalt" aria-pressed="false">
+            <span class="face front">
+              <svg class="field" viewBox="0 0 460 240" aria-hidden="true" focusable="false">
+                <defs><pattern id="sq" width="10" height="10" patternUnits="userSpaceOnUse"><path fill="#fff" d="M1.5 1.5h7v7h-7z"/></pattern></defs>
+                <path fill="url(#sq)" d="M0 0h460v240H0z"/>
+              </svg>
+              <span><span class="tag">İçtihat</span><span class="num" data-count>11.045.085</span><span class="lab">Yargıtay, Danıştay, Anayasa Mahkemesi ve BAM kararı</span></span>
+            </span>
+            <span class="face back"><b>Dört yargı kaynağı, tek arama</b><span>Yargıtay, Danıştay, Anayasa Mahkemesi ve bölge adliye mahkemelerinin kararları birlikte taranır. Sonuçlar daire, yıl ve kaynakla daraltılır; seçilen kararın tam metni açılır.<span class="key">Öndeki her kare yaklaşık 10.000 kararı gösterir.</span></span></span>
+          </button>
+          <button type="button" class="tile on-color t-obsidian" aria-pressed="false">
+            <span class="face front"><span class="tag">Hız</span><span class="num" data-count>~1,18 sn</span><span class="lab">Tek hibrit arama</span></span>
+            <span class="face back"><b>Vektör ve BM25 birlikte</b><span>Kavram araması ile kelime araması aynı istekte çalışır, sonuçlar birleştirilir.</span></span>
+          </button>
+          <button type="button" class="tile on-color t-emerald" aria-pressed="false">
+            <span class="face front"><span class="tag">Gizlilik</span><span class="num" data-count>0 dosya</span><span class="lab">Sunucuya yüklenen müvekkil belgesi</span></span>
+            <span class="face back"><b>Belge değil, sorgu</b><span>Sunucu yalnızca araştırma sorgusunu alır. Ham sorgu metni saklanmaz.</span></span>
+          </button>
+          <button type="button" class="tile on-color w2 t-slate" aria-pressed="false">
+            <span class="face front"><span class="tag">Mevzuat</span><span class="num" data-count>569.319</span><span class="lab">Resmî mevzuat ve madde vektörü</span></span>
+            <span class="face back"><b>Kanun numarasıyla ya da kavramla</b><span>Madde numarasını biliyorsanız metni doğrudan gelir. Bilmiyorsanız konuyu yazmanız yeterlidir.</span></span>
+          </button>
+          <button type="button" class="tile on-color t-amber" aria-pressed="false">
+            <span class="face front"><span class="tag">Güncel</span><span class="num" data-count>1.609.210</span><span class="lab">Güncel delta vektör kaydı</span></span>
+            <span class="face back"><b>Arşive eklenen kayıtlar</b><span>Yeni kayıtlar ana arşivle aynı aramada taranır.</span></span>
+          </button>
+          <button type="button" class="tile on-color t-cyan" aria-pressed="false">
+            <span class="face front"><span class="tag">Üslup</span><span class="num" data-count>5.657</span><span class="lab">Anonim dilekçe üslup örneği</span></span>
+            <span class="face back"><b>KVKK için anonim</b><span>Antetsiz iç üslup referansı. Ofis Pro ve Büro planlarında bulunur.</span></span>
+          </button>
+          <div class="tile live w2 t-obsidian on-color">
+            <span class="tag">Araçlar</span>
+            <div class="now" id="now"><code>batch_search_decisions</code><span>İçtihatta kavramla ve kelimeyle birlikte arar; daire, yıl ve kaynakla süzer.</span></div>
+            <a class="lab" href="#araclar">8 MCP aracının tümü</a>
+            <button type="button" class="pause" id="pause" aria-pressed="false" aria-label="Araç geçişini durdur" hidden><i></i></button>
+          </div>
+        </div>
+      </div></div>
+    </section>
+
+
+    <section class="sec" id="isler">
+      <div class="wrap">
+        <div class="head"><div>
+          <h2 class="big">Masanızdaki işe göre sorun</h2>
+          <p>Komut öğrenmeniz gerekmez. Meslektaşınıza sorar gibi yazarsınız, aramayı yapay zekânız yapar.</p>
+        </div></div>
+        <div class="jobs">
+          <article class="t-cobalt on-color"><span class="tag">Dilekçe araştırması</span><blockquote>Devamsızlık nedeniyle fesihte ispat yükü kimde? Emsal kararlarla özetle.</blockquote><p>İddianızı destekleyen kararları ve dayandığı maddeleri tek yanıtta toplar.</p></article>
+          <article class="t-slate on-color"><span class="tag">İstinaf ve temyiz</span><blockquote>Bu gerekçenin aksine karar veren Yargıtay dairelerini bul, karşı oyları ayır.</blockquote><p>Emsalleri daire ve yıla göre tarar, tam metinde çoğunluk görüşünü karşı oydan ayırır.</p></article>
+          <article class="t-emerald on-color"><span class="tag">Madde doğrulama</span><blockquote>Taslakta geçen TBK m. 344'ün resmî metnini getir ve atfı karşılaştır.</blockquote><p>Maddeyi hafızadan yazdırmaz, resmî mevzuat arşivinden çağırır.</p></article>
+          <article class="t-amber"><span class="tag">Ofis üslubunda taslak</span><blockquote>Kira tespit davası için dilekçe taslağı hazırla, üslup örneklerini esas al.</blockquote><p>Anonim üslup örnekleri ve hukuk yetenek paketleriyle çalışır. Ofis Pro ve Büro planlarında.</p></article>
+        </div>
+
+        <h2 class="big versus-title">Neden klasik arama motoru yerine Lexai?</h2>
+        <div class="versus" role="table" aria-label="Klasik arama motoru ve Lexai Cloud MCP karşılaştırması">
+          <div role="row" class="vh"><span role="columnheader" class="sr">Konu</span><span role="columnheader">Klasik arama motoru</span><span role="columnheader">Lexai Cloud MCP</span></div>
+          <div role="row"><span role="rowheader">Arama</span><span role="cell" class="old">Yazdığınız kelimeyi arar. Kararda başka sözcük geçiyorsa kaçırır.</span><span role="cell" class="new">Kavramı ve kelimeyi birlikte arar, sonuçları tek sırada birleştirir.</span></div>
+          <div role="row"><span role="rowheader">Çalışma yeri</span><span role="cell" class="old">Ayrı sekmede ararsınız, metni kopyalayıp taşırsınız.</span><span role="cell" class="new">Claude veya ChatGPT konuşmanızdan çıkmazsınız.</span></div>
+          <div role="row"><span role="rowheader">Karar okuma</span><span role="cell" class="old">Kararları tek tek açar, ilgili bölümü kendiniz bulursunuz.</span><span role="cell" class="new">Tam metin yapay zekânıza gelir, özet ve karşılaştırma isteyebilirsiniz.</span></div>
+          <div role="row"><span role="rowheader">Mevzuat</span><span role="cell" class="old">Maddeyi başka bir siteden açarsınız.</span><span role="cell" class="new">İçtihat ve madde aynı yanıtta yan yana durur.</span></div>
+          <div role="row"><span role="rowheader">Taslak</span><span role="cell" class="old">Bulduklarınızla boş sayfadan başlarsınız.</span><span role="cell" class="new">Araştırmadan taslağa aynı konuşmada geçersiniz.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec dark" id="fiyatlar">
+      <div class="wrap">
+        <div class="head">
+          <div><h2 class="big">Paketinizi seçin, bugün başlayın</h2><p>Dilediğiniz zaman iptal edin. 14 gün içinde gerekçe göstermeden tam iade alırsınız.</p></div>
+          <fieldset class="cycle" id="cycle" style="margin:0;padding:0" hidden>
+            <legend class="sr">Faturalama dönemi</legend>
+            <label><input type="radio" name="cycle" value="monthly" checked><span>Aylık</span></label>
+            <label><input type="radio" name="cycle" value="yearly"><span>Yıllık, %17 indirimli</span></label>
+          </fieldset>
+        </div>
+
+        <div class="plans">
+          <article class="plan-tile p1" data-plan-code="research">
+            <div class="name"><h3>Araştırma MCP</h3></div>
+            <p class="price"><b data-price>$29</b><span>/ ay</span></p>
+            <p class="bill" data-bill>Aylık faturalanır.</p>
+            <ul class="feat">
+            <li>Ayda <b>400</b> hibrit içtihat araması</li>
+            <li>Ayda <b>1.000</b> tam karar metni</li>
+            <li>Ayda <b>600</b> mevzuat sorgusu</li>
+            <li><b>2</b> eşzamanlı cihaz</li>
+            <li>OAuth 2.1 ve API anahtarı</li>
+            </ul>
+            <a class="btn solid" data-cta href="https://mcp.yukare.net/portal?plan=research&amp;cycle=monthly">Hemen satın al<span class="sr">: Araştırma MCP</span></a>
+          </article>
+
+          <article class="plan-tile p2 on-color" data-plan-code="office_pro">
+            <div class="name"><h3>Ofis Pro</h3><span class="flag">En popüler</span></div>
+            <p class="price"><b data-price>$59</b><span>/ ay</span></p>
+            <p class="bill" data-bill>Aylık faturalanır.</p>
+            <ul class="feat">
+            <li>Ayda <b>1.500</b> hibrit içtihat araması</li>
+            <li>Ayda <b>4.000</b> tam karar metni</li>
+            <li>Ayda <b>2.500</b> mevzuat sorgusu</li>
+            <li><b>5.657</b> KVKK-temiz dilekçe üslup örneği ve hukuk yetenek paketleri</li>
+            <li><b>3</b> eşzamanlı cihaz, dakikada <b>60</b> istek</li>
+            </ul>
+            <a class="btn buy" data-cta href="https://mcp.yukare.net/portal?plan=office_pro&amp;cycle=monthly">Hemen satın al<span class="sr">: Ofis Pro</span></a>
+          </article>
+
+          <article class="plan-tile p3 on-color" data-plan-code="firm_seat">
+            <div class="name"><h3>Hukuk Bürosu Koltuğu</h3></div>
+            <p class="price"><b data-price>$49</b><span>/ koltuk / ay</span></p>
+            <p class="bill" data-bill>Aylık faturalanır.</p>
+            <div class="seats" id="seat-ui" hidden>
+              <label for="seats">Koltuk sayısı (1–50)</label>
+              <div class="stepper">
+                <button type="button" id="seat-minus" aria-label="Koltuk azalt">&minus;</button>
+                <input id="seats" type="number" inputmode="numeric" min="1" max="50" step="1" value="3" autocomplete="off">
+                <button type="button" id="seat-plus" aria-label="Koltuk artır">+</button>
+              </div>
+              <p class="total" aria-live="polite"><span id="total-label">3 koltuk, aylık toplam</span><b id="total">$147</b></p>
+            </div>
+            <ul class="feat">
+            <li>Koltuk başına ayda <b>2.000</b> içtihat araması, <b>6.000</b> tam karar metni ve <b>4.000</b> mevzuat sorgusu</li>
+            <li>Merkezi ekip ve koltuk yönetimi</li>
+            <li>Anında anahtar iptali</li>
+            <li>Koltuk başına <b>4</b> cihaz, dakikada <b>90</b> istek</li>
+            </ul>
+            <a class="btn light" id="seat-cta" data-cta href="https://mcp.yukare.net/portal?plan=firm_seat&amp;cycle=monthly&amp;seats=3">Hemen satın al: 3 koltuk</a>
+          </article>
+        </div>
+        <div class="assure">
+          <div class="trial on-color">
+            <div><h3>Önce deneyin</h3><p>14 gün ücretsiz, kredi kartı istenmez. Hesabınız deneme kotasıyla açılır, süre sonunda ücret alınmaz.</p></div>
+            <a class="btn light" href="https://mcp.yukare.net/portal?mode=register">14 gün ücretsiz dene</a>
+          </div>
+          <div class="invoice" id="fatura">
+            <div><h3>Türkiye'de gider yazılabilir ticari fatura</h3><p>Claude, ChatGPT veya Cursor aboneliğinizdeki gibi: ödeme adımında VKN girip girmemeniz belgeyi belirler.</p></div>
+            <dl>
+              <div><dt><b>%0 KDV</b> VKN ile</dt><dd>Paddle.com adınıza veya büronuza ticari fatura düzenler. KDV'yi 2 No.lu beyannameyle (KDV-2) siz beyan eder, indirim konusu yaparsınız.</dd></div>
+              <div><dt><b>%20 KDV</b> VKN olmadan</dt><dd>KDV ödeme adımında fiyata eklenir ve KDV dahil satış belgesi alırsınız.</dd></div>
+            </dl>
+            <p class="small">%0 KDV vergi muafiyeti değildir. Gider kaydı ve beyan için mali müşavirinize danışın.</p>
+          </div>
+        </div>
+        <noscript><p class="terms">Yıllık ödeme: <a href="https://mcp.yukare.net/portal?plan=research&amp;cycle=yearly">Araştırma MCP $288 / yıl</a>, <a href="https://mcp.yukare.net/portal?plan=office_pro&amp;cycle=yearly">Ofis Pro $588 / yıl</a>, <a href="https://mcp.yukare.net/portal?plan=firm_seat&amp;cycle=yearly&amp;seats=3">Hukuk Bürosu $480 / koltuk / yıl</a>.</p></noscript>
+        <p class="terms">Fiyatlar ABD doları cinsindendir ve vergi hariçtir. Ödemeyi yetkili satıcımız (Merchant of Record) Paddle.com alır; KDV/VAT ödeme adımında hesaplanır. Abonelikler seçtiğiniz dönemin sonunda otomatik yenilenir. <a href="/lexai/refund">İptal ve iade politikası</a></p>
+      </div>
+    </section>
+
+    <section class="sec" id="veri">
+      <div class="wrap">
+        <div class="head"><div>
+          <h2 class="big">Müvekkil dosyası sunucumuza gelmez</h2>
+          <p>Kendi yapay zekânızı kullanırsınız. Yerel dosyalarınızdan modele ne aktarılacağı, seçtiğiniz uygulamanın ve sizin kontrolünüzdedir.</p>
+        </div></div>
+        <div class="flow">
+          <div class="stay on-color"><h3>Sizde kalır</h3><p>Dava dosyaları, dilekçeler, sözleşmeler ve ekler. Lexai'de belge yükleme alanı yoktur.</p></div>
+          <div class="out"><h3>Lexai'ye gider</h3><p>Yalnızca araştırma sorgusu. Kota için adet sayılır, ham metin saklanmaz.</p></div>
+          <div class="back-in"><h3>Size döner</h3><p>Karar künyesi, karar tam metni ve kanun maddesi.</p></div>
+        </div>
+        <dl class="engine">
+          <div><dt>Kavram araması</dt><dd>EmbeddingGemma-2, IVF ve 1-bit RaBitQ</dd></div>
+          <div><dt>Kelime araması</dt><dd>BM25 tam metin dizini</dd></div>
+          <div><dt>Sunucu konumu</dt><dd>Almanya, Avrupa Birliği</dd></div>
+          <div><dt>Giriş</dt><dd>OAuth 2.1 veya iptal edilebilir API anahtarı</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sec ruled" id="araclar">
+      <div class="wrap">
+        <div class="head"><div>
+          <h2 class="big">Yapay zekânız sekiz araç kazanır</h2>
+          <p>Hangi aracın ne zaman çağrılacağına kullandığınız uygulama karar verir. Siz yalnızca hukuki sorunuzu yazarsınız.</p>
+        </div></div>
+        <table class="tools">
+          <thead><tr><th scope="col">Araç</th><th scope="col">Ne yapar</th><th scope="col" class="plan">Araştırma MCP</th><th scope="col" class="plan">Ofis Pro ve Büro</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row"><code>batch_search_decisions</code></th>
+              <td class="desc">İçtihatta kavramla ve kelimeyle birlikte arar; daire, yıl ve kaynakla süzer.</td>
+              <td class="plan yes" data-plan="Araştırma">Dahil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>fetch_decisions</code></th>
+              <td class="desc">Seçilen kararların tam metnini getirir, çoğunluk görüşünü karşı oydan ayırır.</td>
+              <td class="plan yes" data-plan="Araştırma">Dahil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>search_legislation</code></th>
+              <td class="desc">Resmî mevzuatta kavram, kelime veya kanun numarasıyla arar.</td>
+              <td class="plan yes" data-plan="Araştırma">Dahil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>get_legislation_articles</code></th>
+              <td class="desc">İstenen kanun maddesini resmî metniyle getirir.</td>
+              <td class="plan yes" data-plan="Araştırma">Dahil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>research_health</code></th>
+              <td class="desc">Arşiv, mevzuat ve arama motorunun durumunu bildirir.</td>
+              <td class="plan yes" data-plan="Araştırma">Dahil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>list_skills</code></th>
+              <td class="desc">Kullanılabilir hukuk yetenek paketlerini listeler.</td>
+              <td class="plan no" data-plan="Araştırma">Dahil değil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>get_skill_bundle</code></th>
+              <td class="desc">Seçilen yetenek paketini talimat ve referanslarıyla yükler.</td>
+              <td class="plan no" data-plan="Araştırma">Dahil değil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>get_style_examples</code></th>
+              <td class="desc">Dilekçe türüne, mahkemeye ve konuya göre anonim üslup örneği getirir.</td>
+              <td class="plan no" data-plan="Araştırma">Dahil değil</td>
+              <td class="plan yes" data-plan="Pro, Büro">Dahil</td>
+            </tr>
+          </tbody>
+        </table>
+        <ul class="clients" aria-label="Desteklenen uygulamalar">
+          <li><a class="on-color" href="#kurulum" data-open="web">Claude.ai</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="web">ChatGPT</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="desktop">Claude Desktop</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="wizard">Claude Code</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="wizard">Cursor</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="wizard">OpenAI Codex</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="wizard">Antigravity</a></li>
+          <li><a class="on-color" href="#kurulum" data-open="wizard">OpenCode</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec dark" id="kurulum">
+      <div class="wrap">
+        <div class="head"><div>
+          <h2 class="big">Adresi ekleyin, giriş yapın</h2>
+          <p>Bütün uygulamalar aynı MCP adresine bağlanır. Hangisini kullandığınızı seçin.</p>
+        </div></div>
+        <div class="setup">
+          <div class="tabs" role="tablist" aria-label="Uygulama seçin" hidden>
+            <button type="button" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true"><b>Claude.ai / ChatGPT</b><small>Bağlantı adresiyle</small></button>
+            <button type="button" role="tab" id="tab-desktop" aria-controls="panel-desktop" aria-selected="false"><b>Claude Desktop</b><small>.mcpb uzantısıyla</small></button>
+            <button type="button" role="tab" id="tab-wizard" aria-controls="panel-wizard" aria-selected="false"><b>Masaüstü sihirbazı</b><small>Cursor, Codex, Antigravity, OpenCode</small></button>
+          </div>
+          <div>
+            <div class="panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web" tabindex="0">
+              <h3>Claude.ai ve ChatGPT</h3>
+              <div class="copy dark"><code>https://mcp.yukare.net/mcp</code><button type="button" data-copy>Kopyala</button></div>
+              <ol>
+                <li>Uygulamanın ayarlarında bağlayıcılar (Connectors) bölümünü açın.</li>
+                <li>Özel bağlayıcı ekleyin ve bu adresi yapıştırın.</li>
+                <li>Açılan pencerede Lexai hesabınızla giriş yapıp erişimi onaylayın.</li>
+              </ol>
+              <p>Giriş OAuth 2.1 ile yapılır, anahtar kopyalamanız gerekmez.</p>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-desktop" aria-labelledby="tab-desktop" tabindex="0">
+              <h3>Claude Desktop</h3>
+              <ol>
+                <li>Uzantı dosyasını indirin.</li>
+                <li>Dosyaya çift tıklayın ve Claude Desktop'ta kurulumu onaylayın.</li>
+                <li>Portalda oluşturduğunuz API anahtarını uzantı ayarına girin.</li>
+              </ol>
+              <p>Python veya Node.js kurmanız gerekmez.</p>
+              <div class="actions">
+                <a class="btn solid" href="downloads/lexai-cloud-mcp.mcpb" download>.mcpb uzantısını indir</a>
+                <a class="btn" href="https://mcp.yukare.net/portal">API anahtarı oluştur</a>
+              </div>
+              <div class="copy dark"><code>https://mcp.yukare.net/mcp</code><button type="button" data-copy>Kopyala</button></div>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-wizard" aria-labelledby="tab-wizard" tabindex="0">
+              <h3>Masaüstü sihirbazı</h3>
+              <p>Sihirbaz bilgisayarınızdaki uygulamaları bulur, mevcut ayar dosyalarını yedekler ve bağlantıyı kurar. Kurulum paketi henüz bu sayfadan indirilemiyor. O zamana kadar aynı bağlantıyı aşağıdaki ayarla ekleyebilirsiniz.</p>
+              <div class="copy dark"><code>https://mcp.yukare.net/mcp</code><button type="button" data-copy>Kopyala</button></div>
+              <div class="confs">
+              <details>
+                <summary><b>Claude Code</b><code>terminal</code></summary>
+                <div class="copy dark"><pre tabindex="0"><code>claude mcp add --transport http lexai https://mcp.yukare.net/mcp</code></pre><button type="button" data-copy>Kopyala</button></div>
+              </details>
+              <details>
+                <summary><b>Cursor</b><code>~/.cursor/mcp.json</code></summary>
+                <div class="copy dark"><pre tabindex="0"><code>{
+  "mcpServers": {
+    "lexai": { "url": "https://mcp.yukare.net/mcp" }
+  }
+}</code></pre><button type="button" data-copy>Kopyala</button></div>
+              </details>
+              <details>
+                <summary><b>OpenAI Codex</b><code>~/.codex/config.toml</code></summary>
+                <div class="copy dark"><pre tabindex="0"><code>[mcp_servers.lexai]
+url = "https://mcp.yukare.net/mcp"</code></pre><button type="button" data-copy>Kopyala</button></div>
+              </details>
+              <details>
+                <summary><b>Antigravity</b><code>~/.gemini/antigravity/mcp_config.json</code></summary>
+                <div class="copy dark"><pre tabindex="0"><code>{
+  "mcpServers": {
+    "lexai": { "serverUrl": "https://mcp.yukare.net/mcp" }
+  }
+}</code></pre><button type="button" data-copy>Kopyala</button></div>
+              </details>
+              <details>
+                <summary><b>OpenCode</b><code>~/.config/opencode/opencode.json</code></summary>
+                <div class="copy dark"><pre tabindex="0"><code>{
+  "mcp": {
+    "lexai": { "type": "remote", "url": "https://mcp.yukare.net/mcp", "enabled": true }
+  }
+}</code></pre><button type="button" data-copy>Kopyala</button></div>
+              </details>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="sr" id="say" role="status"></p>
+      </div>
+    </section>
+
+    <section class="sec" id="yayinci">
+      <div class="wrap close">
+        <div class="notice">
+          <h2>Kararı avukat verir</h2>
+          <p>Lexai Cloud MCP bir araştırma ve bilgi erişim aracıdır; avukatlık hizmeti veya hukuki mütalaa sunmaz. Yapay zekâ çıktıları ile atıf yapılan karar ve maddeler, kullanılmadan önce yetkili avukat tarafından resmî kaynaklardan (UYAP, mevzuat.gov.tr, Resmî Gazete) teyit edilmelidir.</p>
+        </div>
+        <div class="firm">
+          <h2>Yayıncı</h2>
+          <dl>
+            <div><dt>Şirket</dt><dd>YUKARE LTD</dd></div>
+            <div><dt>Sicil</dt><dd>İngiltere ve Galler, Company No. 17635106</dd></div>
+            <div><dt>Kayıtlı adres</dt><dd>71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom</dd></div>
+            <div><dt>Yetkili satıcı</dt><dd>Paddle.com (Merchant of Record)</dd></div>
+            <div><dt>Destek</dt><dd><a href="mailto:support@yukare.net">support@yukare.net</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot dark">
+    <div class="wrap">
+      <div>
+        <p><b>&copy; 2026 YUKARE LTD.</b> İngiltere ve Galler'de kayıtlıdır, şirket no. 17635106. Kayıtlı adres: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom.</p>
+        <p lang="en">YUKARE LTD is registered in England &amp; Wales (Company No. 17635106). Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders and handles order-related inquiries and returns.</p>
+      </div>
+      <ul>
+        <li><a href="/lexai/">Ürün</a></li>
+        <li><a href="/lexai/privacy">Gizlilik ve KVKK</a></li>
+        <li><a href="/lexai/#fiyatlar">Fiyatlar</a></li>
+        <li><a href="/lexai/terms">Kullanım koşulları</a></li>
+        <li><a href="/">Yukare Ltd</a></li>
+        <li><a href="/lexai/refund">İptal ve iade</a></li>
+        <li><a href="mailto:support@yukare.net">support@yukare.net</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      'use strict';
+      var doc = document, root = doc.documentElement;
+      var $ = function (s, c) { return (c || doc).querySelector(s); };
+      var $$ = function (s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); };
+      var nf = new Intl.NumberFormat('tr-TR');
+      root.classList.add('js');
+
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* Açılışta sayılar, karar alanıyla aynı sürede dolar */
+      if (!calm) $$('[data-count]').forEach(function (el) {
+        var last = el.textContent, m = last.match(/[\d.,]+/), t0 = null, ended = false;
+        var dec = m[0].indexOf(',') > 0, goal = Number(m[0].replace(/\./g, '').replace(',', '.'));
+        if (!goal) return;
+        function end() { ended = true; el.textContent = last; }
+        function step(t) {
+          if (ended) return;
+          if (t0 === null) t0 = t;
+          var k = Math.min(1, (t - t0) / 1500), v = goal * (1 - Math.pow(1 - k, 3));
+          if (k === 1) return end();
+          el.textContent = last.replace(m[0], dec ? v.toFixed(2).replace('.', ',') : nf.format(Math.round(v)));
+          requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+        setTimeout(end, 1800);
+      });
+
+      /* Örnek arama: temsili, ağ isteği yapmaz */
+      var DEMO = [["devamsızlık nedeniyle haklı fesih, kıdem tazminatı, ispat yükü", [["Yargıtay 9. HD", "Devamsızlığın haklı bir nedene dayanması", "0,91", 1], ["Yargıtay 9. HD", "Devamsızlık tutanağı ve tanık anlatımı", "0,87", 3], ["BAM iş dairesi", "Fesihte altı iş günlük süre", "0,82", 2]], [["4857 s. İş K. m. 25/II-g", "Devamsızlık nedeniyle haklı fesih"], ["4857 s. İş K. m. 26", "Fesih hakkını kullanma süresi"], ["1475 s. K. m. 14", "Kıdem tazminatı"]]], ["anonim şirket genel kurul kararının iptali, muhalefet şerhi, çağrı usulü", [["Yargıtay 11. HD", "Toplantıya katılan pay sahibinin muhalefet şerhi", "0,93", 1], ["Yargıtay 11. HD", "Çağrı usulüne aykırılığın karara etkisi", "0,89", 2], ["BAM ticaret dairesi", "Kararın yürütülmesinin geri bırakılması", "0,81", 4]], [["6102 s. TTK m. 445", "İptal davası ve üç aylık süre"], ["6102 s. TTK m. 446", "İptal davası açabilecekler"], ["6102 s. TTK m. 447", "Butlan"]]], ["kira bedelinin tespiti, beş yıllık süre, hakkaniyet, emsal kira", [["Yargıtay 3. HD", "Beş yılı dolan kirada hakkaniyete uygun bedel", "0,92", 1], ["Yargıtay 3. HD", "Emsal kira araştırması ve bilirkişi incelemesi", "0,88", 2], ["BAM hukuk dairesi", "Tespit davasının açılma zamanı", "0,84", 3]], [["6098 s. TBK m. 344", "Kira bedelinin belirlenmesi"], ["6098 s. TBK m. 345", "Dava açma süresi ve kararın etkisi"], ["6098 s. TBK m. 343", "Kiracı aleyhine değişiklik yasağı"]]]];
+      var run = $('#run'), clock = $('#clock'), asks = $$('[data-ask]'), job = 0;
+      function node(tag, cls, text) {
+        var n = doc.createElement(tag);
+        if (cls) n.className = cls;
+        if (text) n.textContent = text;
+        return n;
+      }
+      function fill(d) {
+        var hits = $('#hits'), laws = $('#laws');
+        hits.textContent = ''; laws.textContent = '';
+        d[1].forEach(function (h) {
+          var li = node('li'), sc = node('span', 'score'), bar = node('i');
+          bar.style.setProperty('--s', h[2].replace(',', '.'));
+          sc.append(bar, node('b', '', h[2]), ' ', node('small', '', 'BM25 #' + h[3]));
+          li.append(node('span', 'court', h[0]), ' ', node('span', 'topic', h[1]), ' ', sc);
+          hits.append(li);
+        });
+        d[2].forEach(function (l) {
+          var li = node('li');
+          li.append(node('b', '', l[0]), ' ', node('span', '', l[1]));
+          laws.append(li);
+        });
+      }
+      function ask(i, announce) {
+        var id = ++job, d = DEMO[i], t0 = performance.now();
+        asks.forEach(function (b, n) { b.setAttribute('aria-pressed', String(n === i)); });
+        $('#ask-text').textContent = d[0];
+        fill(d);
+        function finish() {
+          if (id !== job) return;
+          job++;
+          clock.textContent = '1,18';
+          run.className = 'run done';
+          if (announce) $('#demo-say').textContent = 'Örnek sonuç hazır: 3 karar, 3 kanun maddesi.';
+        }
+        $('#demo-say').textContent = '';
+        if (calm) return finish();
+        run.className = 'run';
+        void run.offsetWidth;
+        run.className = 'run busy';
+        (function tick() {
+          if (id !== job) return;
+          clock.textContent = Math.min(1.18, (performance.now() - t0) / 1000).toFixed(2).replace('.', ',');
+          requestAnimationFrame(tick);
+        })();
+        setTimeout(finish, 1180);
+      }
+      asks.forEach(function (b, i) { b.addEventListener('click', function () { ask(i, true); }); });
+      if (!calm && 'IntersectionObserver' in window) {
+        var seen = new IntersectionObserver(function (e) {
+          if (!e[0].isIntersecting) return;
+          seen.disconnect();
+          if (job === 0) ask(0, false);
+        }, { threshold: 0.4 });
+        seen.observe(run);
+      }
+
+      /* Çevrilen kutular */
+      $$('.tile[aria-pressed]').forEach(function (t) {
+        t.addEventListener('click', function () {
+          t.setAttribute('aria-pressed', String(t.getAttribute('aria-pressed') !== 'true'));
+        });
+      });
+
+      /* Araç kutusu: sekiz aracı sırayla gösterir, durdurulabilir */
+      var now = $('#now'), pause = $('#pause'), turn = 0;
+      var tools = $$('.tools tbody tr').map(function (r) {
+        return [$('code', r).textContent, $('.desc', r).textContent];
+      });
+      var stopped = calm;
+      function showPause() {
+        pause.setAttribute('aria-pressed', String(stopped));
+        pause.setAttribute('aria-label', stopped ? 'Araç geçişini başlat' : 'Araç geçişini durdur');
+      }
+      pause.hidden = false;
+      showPause();
+      pause.addEventListener('click', function () { stopped = !stopped; showPause(); });
+      setInterval(function () {
+        if (stopped || doc.hidden) return;
+        turn = (turn + 1) % tools.length;
+        now.firstElementChild.textContent = tools[turn][0];
+        now.lastElementChild.textContent = tools[turn][1];
+        now.classList.remove('in');
+        void now.offsetWidth;
+        now.classList.add('in');
+      }, 3600);
+
+      /* Fiyatlar: dönem, koltuk ve ödeme bağlantıları */
+      var PORTAL = 'https://mcp.yukare.net/portal';
+      var plans = {
+        research: { monthly: 29, yearly: 24 },
+        office_pro: { monthly: 59, yearly: 49 },
+        firm_seat: { monthly: 49, yearly: 40 }
+      };
+      var seatBox = $('#seats'), minus = $('#seat-minus'), plus = $('#seat-plus'), seats = 3;
+      function money(n) { return '$' + nf.format(n); }
+      function render() {
+        var yearly = $('input[name="cycle"]:checked').value === 'yearly';
+        var cycle = yearly ? 'yearly' : 'monthly';
+        Object.keys(plans).forEach(function (code) {
+          var p = plans[code], el = $('[data-plan-code="' + code + '"]'), firm = code === 'firm_seat';
+          var unit = firm ? 'Koltuk başına yılda ' : 'Yılda ';
+          $('[data-price]', el).textContent = money(p[cycle]);
+          $('[data-bill]', el).textContent = yearly
+            ? unit + money(p.yearly * 12) + ' olarak faturalanır. Aylık ödemeye göre ' + money((p.monthly - p.yearly) * 12) + ' tasarruf.'
+            : 'Aylık faturalanır.';
+          $('[data-cta]', el).href = PORTAL + '?plan=' + code + '&cycle=' + cycle + (firm ? '&seats=' + seats : '');
+        });
+        $('#total-label').textContent = seats + ' koltuk, ' + (yearly ? 'yıllık' : 'aylık') + ' toplam';
+        $('#total').textContent = money(seats * (yearly ? 480 : 49));
+        $('#seat-cta').textContent = 'Hemen satın al: ' + seats + ' koltuk';
+        minus.disabled = seats <= 1;
+        plus.disabled = seats >= 50;
+      }
+      function setSeats(n, write) {
+        seats = Math.min(50, Math.max(1, Math.round(n) || 1));
+        if (write) seatBox.value = seats;
+        render();
+      }
+      minus.addEventListener('click', function () { setSeats(seats - 1, true); });
+      plus.addEventListener('click', function () { setSeats(seats + 1, true); });
+      seatBox.addEventListener('input', function () {
+        if (seatBox.value !== '') setSeats(Number(seatBox.value), Number(seatBox.value) > 50);
+      });
+      seatBox.addEventListener('change', function () { setSeats(Number(seatBox.value), true); });
+      $$('input[name="cycle"]').forEach(function (r) { r.addEventListener('change', render); });
+      $('#cycle').hidden = false;
+      $('#seat-ui').hidden = false;
+      setSeats(Number(seatBox.value), true);
+      window.addEventListener('pageshow', function () { setSeats(Number(seatBox.value), true); });
+
+      /* Kurulum sekmeleri */
+      var tabs = $$('[role="tab"]');
+      function openTab(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          $('#' + t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) tab.focus();
+      }
+      $('.tabs').hidden = false;
+      openTab(tabs[0]);
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { openTab(t); });
+        t.addEventListener('keydown', function (e) {
+          var to = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+          if (to === undefined) return;
+          e.preventDefault();
+          openTab(tabs[(to + tabs.length) % tabs.length], true);
+        });
+      });
+      $$('[data-open]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          openTab($('#tab-' + a.getAttribute('data-open')));
+          $$('.confs details').forEach(function (d) { d.open = $('b', d).textContent === a.textContent; });
+        });
+      });
+
+      /* Kopyalama */
+      function legacyCopy(text) {
+        var ta = doc.createElement('textarea');
+        ta.value = text;
+        ta.style.cssText = 'position:fixed;top:0;opacity:0';
+        doc.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = doc.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        return ok;
+      }
+      $$('[data-copy]').forEach(function (b) {
+        var timer;
+        b.addEventListener('click', function () {
+          var text = $('code', b.parentNode).textContent;
+          function done(ok) {
+            b.textContent = ok ? 'Kopyalandı' : 'Seçip kopyalayın';
+            $('#say').textContent = ok ? 'Panoya kopyalandı' : 'Kopyalanamadı, metni seçip kopyalayın';
+            clearTimeout(timer);
+            timer = setTimeout(function () { b.textContent = 'Kopyala'; $('#say').textContent = ''; }, 2200);
+          }
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+          } else { done(legacyCopy(text)); }
+        });
+      });
+
+      /* Mobil menü bağlantıdan sonra kapanır */
+      $$('.menu nav a').forEach(function (a) {
+        a.addEventListener('click', function () { $('.menu').open = false; });
+      });
+    })();
+  </script>
+</body>
+</html>
