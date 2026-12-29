@@ -355,7 +355,7 @@ h2.big { font-size: clamp(33px, 4.4vw, 54px); font-weight: 300; line-height: 1.1
 .cycle input:checked + span { background: var(--on-dark); color: var(--ink); }
 .cycle input:focus-visible + span { outline: 3px solid var(--sky); outline-offset: 3px; }
 
-.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
 .plan-tile {
   display: flex; flex-direction: column; padding: 28px; border: 1px solid var(--hair); border-radius: var(--r-lg);
   background: var(--card); color: var(--on-dark);
@@ -504,7 +504,6 @@ main > .dark:first-child { margin-top: calc(-1px - var(--header)); border-radius
   .archive .num { font-size: clamp(46px, 7.4vw, 76px); }
   .jobs { grid-template-columns: 1fr 1fr; }
   .plans { grid-template-columns: 1fr 1fr; }
-  .p3 { grid-column: 1 / -1; }
   .bill { min-height: 0; }
   .assure { grid-template-columns: 1fr; }
   .tools tbody th { width: 14.5em; }
